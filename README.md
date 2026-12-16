@@ -83,6 +83,11 @@ Il condensatore da 100 nF e la media fatta dal firmware rendono la lettura stabi
 
 ![Dove saldare sul Lenoir](lenoir/dove_saldare.jpg)
 
+Il connettore visto dal lato dei fili: il **rosso** (+5 V) è il primo filo, quello vicino alla vite; il **giallo**
+(massa) è il terzo, dopo il blu.
+
+![Connettore del Lenoir dal lato dei fili](lenoir/connettore_fili.jpg)
+
 ![Ricevitore IR del Lenoir](lenoir/ricevitore.jpg)
 
 Impostazioni: `clima.tipo` 1, `clima.scala` 500, `clima.soglia_mv` 500.
