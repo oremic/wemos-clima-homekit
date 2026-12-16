@@ -83,6 +83,10 @@ Il condensatore da 100 nF e la media fatta dal firmware rendono la lettura stabi
 
 ![Dove saldare sul Lenoir](lenoir/dove_saldare.jpg)
 
+La schedina display vista davanti, montata sul condizionatore, con il connettore dei fili:
+
+![Schedina display del Lenoir vista davanti](lenoir/schedina_davanti.jpg)
+
 Il connettore visto dal lato dei fili: il **rosso** (+5 V) è il primo filo, quello vicino alla vite; il **giallo**
 (massa) è il terzo, dopo il blu.
 
